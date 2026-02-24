@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/pruebareact/static/css/main.bcfeb41d.css",
+    "main.js": "/pruebareact/static/js/main.9d55600b.js",
+    "static/js/453.95cb1618.chunk.js": "/pruebareact/static/js/453.95cb1618.chunk.js",
+    "index.html": "/pruebareact/index.html",
+    "main.bcfeb41d.css.map": "/pruebareact/static/css/main.bcfeb41d.css.map",
+    "main.9d55600b.js.map": "/pruebareact/static/js/main.9d55600b.js.map",
+    "453.95cb1618.chunk.js.map": "/pruebareact/static/js/453.95cb1618.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bcfeb41d.css",
+    "static/js/main.9d55600b.js"
+  ]
+}
